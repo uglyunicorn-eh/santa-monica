@@ -26,9 +26,9 @@
   },
   "homepage": "https://github.com/uglyunicorn-eh/santa-monica",
   "dependencies": {
-    "hono": "^4.13.14",
-    "jose": "^6.2.13",
-    "valibot": "1.5.0"
+    "hono": "^4.13.23",
+    "jose": "^6.3.0",
+    "valibot": "1.6.0"
   },
   "devDependencies": {
     "@cloudflare/vitest-plugin": "^1.4.9",
